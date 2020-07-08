@@ -111,6 +111,7 @@ Dapat kita coba ketikkan <b>localhost:8080</b> maka langsung akan ke Login. Sepe
 
 <h3><b>TAMPILAN KESELURUHAN</b></h3>
 Tampilan Awal<br><br>
+
 ![tam1](https://user-images.githubusercontent.com/62318532/86905447-44853300-c13c-11ea-9424-65e9dd3cd9bf.jpg)<br><br>
 
 <br><br>Tampilan saat berhasil Login<br><br>
@@ -126,9 +127,9 @@ Tampilan saat klik logout <br><br>
 
 
 <h1>LANGKAH PUSH FILE KE GITHUB</h1><br>
-Pertama kita klik kanan pada folder file <b>CI, lalu klik “Git Bash Here</b><br><br>
-![git1](https://user-images.githubusercontent.com/62318532/86905503-56ff6c80-c13c-11ea-9428-140f87c42fa1.jpg)
-<br><br>
+Pertama kita klik kanan pada folder file <b>CI, lalu klik “Git Bash Here"</b><br><br>
+
+![git1 - Copy](https://user-images.githubusercontent.com/62318532/86905768-bfe6e480-c13c-11ea-8bd0-16959697cdd2.jpg))<br><br>
 
 Maka akan tampil command git bash seperti dibawah ini, dan ketik perintah  <b>git init</b><br><br>
 ![git2](https://user-images.githubusercontent.com/62318532/86897642-e6ebe900-c131-11ea-97a1-a94c8fe71337.png)<br><br>
